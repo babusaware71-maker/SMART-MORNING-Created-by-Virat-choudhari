@@ -1,0 +1,6 @@
+{
+  "name": "SMART MORNING – School Assembly App",
+  "description": "A vibrant, child-friendly, read-only daily school assembly guide in Marathi, Hindi, and English for Grades 1 to 12 with curated Dinvishesh, anthems, prayers, thoughts, proverbs, moral stories, GK, and morning chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
